@@ -1,0 +1,50 @@
+version: 1
+repo: agent-observability-evals
+status: scaffolded
+schema_name: agent_observability_trace_v0
+purpose: Minimal trace envelope for scenario-level failure attribution and eval scoring.
+fields:
+  - name: trace_id
+    type: string
+    required: true
+    description: Unique identifier for a single task run.
+  - name: scenario_id
+    type: string
+    required: true
+    description: Scenario specification identifier.
+  - name: started_at_utc
+    type: datetime
+    required: true
+    description: Task start timestamp in UTC.
+  - name: step_index
+    type: integer
+    required: true
+    description: Monotonic step number in the run.
+  - name: planner_state_hash
+    type: string
+    required: false
+    description: Optional hash/fingerprint of the planner state.
+  - name: retrieved_context_snapshot
+    type: object
+    required: false
+    description: Snapshot of relevant external state before action.
+  - name: tool_event
+    type: object
+    required: false
+    description: Tool name, arguments, and output for a step.
+  - name: verifier_decision
+    type: object
+    required: false
+    description: Verifier/scorer judgement for the step or run.
+  - name: final_outcome
+    type: string
+    required: true
+    description: Final outcome label (success, failure, misleading_success).
+  - name: failure_labels
+    type: array[string]
+    required: false
+    description: Failure taxonomy labels such as stale_state/tool_misuse.
+non_goals:
+  - Full production telemetry pipeline
+  - Vendor-specific trace formats
+updated_at_utc: '2026-05-23T00:33:56Z'

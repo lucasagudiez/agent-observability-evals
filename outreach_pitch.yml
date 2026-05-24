@@ -1,0 +1,9 @@
+version: 1
+repo: agent-observability-evals
+base_pitch: I am building a small open-source research scaffold around Agent Observability Evals. It maps recent papers and
+  public repos into a feature matrix, scenario specs, and prototype components, and I would value feedback on which features
+  are most useful to implement next.
+variants:
+  famous_lab: Short memo + feature matrix tailored to frontier-lab research direction.
+  paper_author: Your paper is mapped in papers.yml; feedback requested on implementation priority.
+  open_source_maintainer: Looking for extension/issue/PR opportunities aligned with this repo.

@@ -1,0 +1,16 @@
+version: 1
+repo: agent-observability-evals
+target_labs:
+- Anthropic AI Observability
+- Anthropic Safeguards
+- Anthropic Model Evaluations
+- OpenAI safety/evals/agents teams
+- AI safety/control/evals researchers
+research_questions:
+- trace schema
+- failure attribution
+- stale-state detector
+- tool-misuse detector
+- misleading-success detector
+- rubric outcome format
+- scorer/verifier plugins

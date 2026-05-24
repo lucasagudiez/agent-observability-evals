@@ -1,0 +1,55 @@
+version: 1
+repo: agent-observability-evals
+posts:
+- title: 'seed: lab/project blogs to research'
+  source: null
+  url: null
+  date: null
+  features_or_design_patterns_to_adapt: []
+- title: Anthropic AI observability materials
+  status: seed_to_research
+  source: null
+  url: null
+  date: null
+  key_claims: []
+  features_or_design_patterns_to_adapt: []
+  target_lab_signal: null
+- title: Anthropic safeguards posts
+  status: seed_to_research
+  source: null
+  url: null
+  date: null
+  key_claims: []
+  features_or_design_patterns_to_adapt: []
+  target_lab_signal: null
+- title: agent observability tool blogs
+  status: seed_to_research
+  source: null
+  url: null
+  date: null
+  key_claims: []
+  features_or_design_patterns_to_adapt: []
+  target_lab_signal: null
+- title: Demystifying evals for AI agents
+  status: researched_exact_source
+  source: Anthropic
+  url: https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents
+  date: null
+  key_claims:
+  - agent evals need careful design
+  features_or_design_patterns_to_adapt:
+  - rubrics
+  - failure categories
+  - tool-use traces
+  target_lab_signal: Anthropic
+- title: Measuring autonomous AI capabilities
+  status: researched_exact_source
+  source: METR
+  url: https://metr.org/measuring-autonomous-ai-capabilities/
+  date: null
+  key_claims:
+  - autonomous capability evaluation matters
+  features_or_design_patterns_to_adapt:
+  - time horizon and autonomy metrics
+  target_lab_signal: METR
+updated_at_utc: '2026-05-24T09:07:01Z'

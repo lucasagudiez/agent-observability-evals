@@ -1,0 +1,5 @@
+version: 1
+repo: agent-observability-evals
+notes:
+- 'Keep claims honest: prototype/scaffold until implemented and tested.'
+- Map every feature to paper/repo/blog evidence.

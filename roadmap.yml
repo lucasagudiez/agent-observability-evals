@@ -1,0 +1,24 @@
+version: 1
+updated_at_utc: '2026-05-22T20:25:20Z'
+repo: agent-observability-evals
+phases:
+- id: phase_0
+  status: created
+  tasks:
+  - public scaffold
+  - papers.yml
+  - feature_matrix.yml
+  - outreach pitch
+- id: phase_1
+  status: planned
+  tasks:
+  - add 20 papers
+  - add 10 repos
+  - add 10 blogs/project pages
+  - update feature matrix
+- id: phase_2
+  status: planned
+  tasks:
+  - scenario specs
+  - trace schema
+  - minimal runner/tests for promoted repos

@@ -1,0 +1,104 @@
+version: 1
+repo: agent-observability-evals
+repos:
+- name: agent observability repos
+  status: seed_to_research
+  url: null
+  license: null
+  features: []
+  gaps: []
+  outreach_targets: []
+- name: eval harness repos
+  status: seed_to_research
+  url: null
+  license: null
+  features: []
+  gaps: []
+  outreach_targets: []
+- name: safety benchmark repos
+  status: seed_to_research
+  url: null
+  license: null
+  features: []
+  gaps: []
+  outreach_targets: []
+- name: trace monitoring frameworks
+  status: seed_to_research
+  url: null
+  license: null
+  features: []
+  gaps: []
+  outreach_targets: []
+- name: LangSmith / Braintrust / Arize public examples
+  status: seed_to_research
+  url: null
+  license: null
+  features: []
+  gaps: []
+  outreach_targets: []
+- name: METR public resources
+  status: researched_exact_source
+  url: https://metr.org/
+  owner_org_or_author: METR
+  license: null
+  stars_if_available: null
+  what_features_it_has:
+  - eval methodology
+  - benchmarks/posts
+  what_features_it_lacks:
+  - Lucas-specific trace observability proposal
+  what_we_can_reproduce_or_extend: []
+  issue_or_pr_opportunities: []
+  outreach_targets: []
+- name: OpenAI Evals
+  status: researched_exact_source
+  url: https://github.com/openai/evals
+  owner_org_or_author: OpenAI
+  license: MIT
+  stars_if_available: null
+  what_features_it_has:
+  - eval dataset/task format
+  - model-graded and rule-based eval patterns
+  - benchmark runner structure
+  what_features_it_lacks:
+  - first-class agent trace observability taxonomy
+  - stale-state and misleading-success detector primitives
+  what_we_can_reproduce_or_extend:
+  - scorer/verifier plugin contracts
+  - failure attribution metadata fields
+  issue_or_pr_opportunities: []
+  outreach_targets: []
+- name: Inspect AI
+  status: researched_exact_source
+  url: https://github.com/UKGovernmentBEIS/inspect_ai
+  owner_org_or_author: UK AISI / UKGovernmentBEIS
+  license: MIT
+  stars_if_available: null
+  what_features_it_has:
+  - agentic benchmark execution
+  - sandboxed task environments
+  - scoring hooks
+  what_features_it_lacks:
+  - explicit misleading-success detector
+  - unified cross-tool trace schema for our failure taxonomy
+  what_we_can_reproduce_or_extend:
+  - scenario specs and scorer patterns for agent-observability failures
+  issue_or_pr_opportunities: []
+  outreach_targets: []
+- name: Langfuse
+  status: researched_exact_source
+  url: https://github.com/langfuse/langfuse
+  owner_org_or_author: Langfuse
+  license: MIT
+  stars_if_available: null
+  what_features_it_has:
+  - open-source LLM tracing/observability stack
+  - prompt/trace analytics
+  - eval integrations
+  what_features_it_lacks:
+  - benchmark-native stale-state, tool-misuse, and misleading-success labels
+  what_we_can_reproduce_or_extend:
+  - trace schema fields and annotation workflow for eval scenarios
+  issue_or_pr_opportunities: []
+  outreach_targets: []
+updated_at_utc: '2026-05-24T09:07:01Z'

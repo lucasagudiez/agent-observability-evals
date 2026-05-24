@@ -1,0 +1,93 @@
+version: 1
+updated_at_utc: '2026-05-24T09:07:01Z'
+repo: agent-observability-evals
+papers:
+- title: Anthropic agent evals engineering posts
+  status: seed_to_research
+  url: null
+  authors: null
+  lab_or_institution: null
+  key_contribution: null
+  features_to_include_or_track: []
+  implementation_status_in_our_repo: planned
+  outreach_targets_from_authors: []
+- title: Anthropic AI observability / safeguards materials
+  status: seed_to_research
+  url: null
+  authors: null
+  lab_or_institution: null
+  key_contribution: null
+  features_to_include_or_track: []
+  implementation_status_in_our_repo: planned
+  outreach_targets_from_authors: []
+- title: AI control and monitorability papers
+  status: seed_to_research
+  url: null
+  authors: null
+  lab_or_institution: null
+  key_contribution: null
+  features_to_include_or_track: []
+  implementation_status_in_our_repo: planned
+  outreach_targets_from_authors: []
+- title: chain-of-thought monitorability papers
+  status: seed_to_research
+  url: null
+  authors: null
+  lab_or_institution: null
+  key_contribution: null
+  features_to_include_or_track: []
+  implementation_status_in_our_repo: planned
+  outreach_targets_from_authors: []
+- title: tool-use safety / prompt-injection / agent security papers
+  status: seed_to_research
+  url: null
+  authors: null
+  lab_or_institution: null
+  key_contribution: null
+  features_to_include_or_track: []
+  implementation_status_in_our_repo: planned
+  outreach_targets_from_authors: []
+- title: managed agents / rubric outcomes / sub-agent delegation
+  status: seed_to_research
+  url: null
+  authors: null
+  lab_or_institution: null
+  key_contribution: null
+  features_to_include_or_track: []
+  implementation_status_in_our_repo: planned
+  outreach_targets_from_authors: []
+- title: Measuring autonomous AI capabilities
+  status: researched_exact_source
+  url: https://metr.org/measuring-autonomous-ai-capabilities/
+  authors: null
+  lab_or_institution: METR
+  key_contribution: Autonomous-capability evaluation framing.
+  features_to_include_or_track:
+  - autonomy evals
+  - task horizon
+  - capability measurement
+  implementation_status_in_our_repo: planned
+  outreach_targets_from_authors: []
+- title: Evaluating R&D capabilities of LLMs
+  status: researched_exact_source
+  url: https://metr.org/blog/2024-11-22-evaluating-r-d-capabilities-of-llms/
+  authors: null
+  lab_or_institution: METR
+  key_contribution: RE-Bench-style evaluation of AI R&D capabilities.
+  features_to_include_or_track:
+  - R&D task scoring
+  - time horizon
+  - anti-gaming
+  implementation_status_in_our_repo: planned
+  outreach_targets_from_authors: []
+- title: Time horizons
+  status: researched_exact_source
+  url: https://metr.org/time-horizons/
+  authors: null
+  lab_or_institution: METR
+  key_contribution: Time-horizon framing for measuring AI task capability.
+  features_to_include_or_track:
+  - time horizon metric
+  - long-horizon task reliability
+  implementation_status_in_our_repo: planned
+  outreach_targets_from_authors: []

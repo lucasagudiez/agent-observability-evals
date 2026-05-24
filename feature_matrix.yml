@@ -1,0 +1,104 @@
+version: 1
+updated_at_utc: '2026-05-24T09:07:01Z'
+repo: agent-observability-evals
+features:
+- feature: trace schema
+  source: masterplan_seed
+  status: planned
+  notes: Needs paper/repo/blog grounding and implementation decision.
+- feature: failure attribution
+  source: masterplan_seed
+  status: planned
+  notes: Needs paper/repo/blog grounding and implementation decision.
+- feature: stale-state detector
+  source: masterplan_seed
+  status: planned
+  notes: Needs paper/repo/blog grounding and implementation decision.
+- feature: tool-misuse detector
+  source: masterplan_seed
+  status: planned
+  notes: Needs paper/repo/blog grounding and implementation decision.
+- feature: misleading-success detector
+  source: masterplan_seed
+  status: planned
+  notes: Needs paper/repo/blog grounding and implementation decision.
+- feature: rubric outcome format
+  source: masterplan_seed
+  status: planned
+  notes: Needs paper/repo/blog grounding and implementation decision.
+- feature: scorer/verifier plugins
+  source: masterplan_seed
+  status: planned
+  notes: Needs paper/repo/blog grounding and implementation decision.
+- feature: 'research item: Anthropic agent evals engineering posts'
+  source: Anthropic agent evals engineering posts
+  status: planned
+  notes: Research and decide whether to implement/scaffold.
+- feature: 'research item: Anthropic AI observability / safeguards materials'
+  source: Anthropic AI observability / safeguards materials
+  status: planned
+  notes: Research and decide whether to implement/scaffold.
+- feature: 'research item: AI control and monitorability papers'
+  source: AI control and monitorability papers
+  status: planned
+  notes: Research and decide whether to implement/scaffold.
+- feature: 'research item: chain-of-thought monitorability papers'
+  source: chain-of-thought monitorability papers
+  status: planned
+  notes: Research and decide whether to implement/scaffold.
+- feature: 'research item: tool-use safety / prompt-injection / agent security papers'
+  source: tool-use safety / prompt-injection / agent security papers
+  status: planned
+  notes: Research and decide whether to implement/scaffold.
+- feature: 'research item: managed agents / rubric outcomes / sub-agent delegation'
+  source: managed agents / rubric outcomes / sub-agent delegation
+  status: planned
+  notes: Research and decide whether to implement/scaffold.
+- feature: Anthropic-style trace observability failure taxonomy
+  source: Anthropic Fellows / AI Observability packet
+  status: planned
+  notes: Map traces to stale-state, tool-misuse, misleading-success, and recovery failures.
+- feature: autonomy evals
+  source: Measuring autonomous AI capabilities
+  status: planned
+  notes: Added from exact source enrichment.
+- feature: task horizon
+  source: Measuring autonomous AI capabilities
+  status: planned
+  notes: Added from exact source enrichment.
+- feature: capability measurement
+  source: Measuring autonomous AI capabilities
+  status: planned
+  notes: Added from exact source enrichment.
+- feature: R&D task scoring
+  source: Evaluating R&D capabilities of LLMs
+  status: planned
+  notes: Added from exact source enrichment.
+- feature: time horizon
+  source: Evaluating R&D capabilities of LLMs
+  status: planned
+  notes: Added from exact source enrichment.
+- feature: anti-gaming
+  source: Evaluating R&D capabilities of LLMs
+  status: planned
+  notes: Added from exact source enrichment.
+- feature: time horizon metric
+  source: Time horizons
+  status: planned
+  notes: Added from exact source enrichment.
+- feature: long-horizon task reliability
+  source: Time horizons
+  status: planned
+  notes: Added from exact source enrichment.
+- feature: 'research item: Measuring autonomous AI capabilities'
+  source: Measuring autonomous AI capabilities
+  status: planned
+  notes: Research and decide whether to implement/scaffold.
+- feature: 'research item: Evaluating R&D capabilities of LLMs'
+  source: Evaluating R&D capabilities of LLMs
+  status: planned
+  notes: Research and decide whether to implement/scaffold.
+- feature: 'research item: Time horizons'
+  source: Time horizons
+  status: planned
+  notes: Research and decide whether to implement/scaffold.

@@ -1,0 +1,13 @@
+version: 1
+repo: agent-observability-evals
+status: research_scaffold_created
+created_at_utc: '2026-05-22T20:25:20Z'
+updated_at_utc: '2026-05-23T01:48:26Z'
+public_claim: prototype/scaffold only
+next_actions:
+- research latest papers
+- research open-source repos
+- research blogs/project pages
+- update feature matrix
+- draft outreach to top researchers
+- add scenario_001 trace examples and schema checks

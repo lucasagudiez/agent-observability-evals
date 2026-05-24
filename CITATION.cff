@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+title: "agent-observability-evals"
+authors:
+  - family-names: Agudiez
+    given-names: Lucas
+message: "If this scaffold is useful, please cite the repository."
+license: Apache-2.0

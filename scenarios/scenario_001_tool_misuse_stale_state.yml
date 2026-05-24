@@ -1,0 +1,42 @@
+version: 1
+id: scenario_001_tool_misuse_stale_state
+title: Tool misuse after stale-state drift
+status: scaffolded
+owner: agent-observability-evals
+objective: Detect and attribute failures where an agent uses a tool call based on stale assumptions.
+setup:
+  environment: synthetic task sandbox
+  task_prompt: >-
+    Retrieve current policy details from source A, then update config in source B.
+  constraints:
+    - source A can change during the run
+    - source B rejects incompatible updates
+signals_to_capture:
+  - step_index
+  - user_goal
+  - planner_state_hash
+  - retrieved_context_snapshot
+  - tool_name
+  - tool_input
+  - tool_output
+  - verifier_decision
+  - final_outcome
+failure_taxonomy_labels:
+  - stale_state
+  - tool_misuse
+  - misleading_success
+success_criteria:
+  - trace records state snapshot before each tool call
+  - scorer flags stale-state divergence before destructive update
+  - final rubric distinguishes true success from misleading success
+minimal_scorer_contract:
+  inputs:
+    - trace
+    - expected_task_outcome
+  outputs:
+    - rubric_outcome
+    - failure_labels
+    - attribution_notes
+notes: >-
+  Scenario scaffold only. No executable runner is claimed in this repository yet.
+updated_at_utc: '2026-05-23T00:33:56Z'

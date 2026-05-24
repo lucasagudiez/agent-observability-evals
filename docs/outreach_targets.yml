@@ -1,0 +1,128 @@
+version: 1
+repo: agent-observability-evals
+targets:
+- name: Anthropic AI Observability team
+  organization: Anthropic
+  tier: tier_1_team
+  quality_score_0_5: 5
+  status: needs_public_contact_resolution
+  why_high_quality: AI observability / trace diagnostics
+  source_url: https://www.anthropic.com/careers/jobs
+  outreach_angle: Send repo-specific one-page memo and ask for technical feedback on feature prioritization.
+  added_at_utc: '2026-05-23T00:19:17Z'
+  contact_resolution_status: resolved
+  contact_type: team_page
+  contact_email: null
+  contact_url: https://www.anthropic.com/careers/jobs
+  contact_confidence: medium
+  contact_notes: Team-level target. Resolve named researchers or application/referral route before direct outreach.
+  contact_resolved_at_utc: '2026-05-24T04:04:41Z'
+- name: Anthropic Model Evaluations team
+  organization: Anthropic
+  tier: tier_1_team
+  quality_score_0_5: 5
+  status: needs_public_contact_resolution
+  why_high_quality: evals infrastructure
+  source_url: https://www.anthropic.com/careers/jobs
+  outreach_angle: Send repo-specific one-page memo and ask for technical feedback on feature prioritization.
+  added_at_utc: '2026-05-23T00:19:17Z'
+  contact_resolution_status: resolved
+  contact_type: team_page
+  contact_email: null
+  contact_url: https://www.anthropic.com/careers/jobs
+  contact_confidence: medium
+  contact_notes: Team-level target. Resolve named researchers or application/referral route before direct outreach.
+  contact_resolved_at_utc: '2026-05-24T04:04:41Z'
+- name: Anthropic Safeguards team
+  organization: Anthropic
+  tier: tier_1_team
+  quality_score_0_5: 5
+  status: needs_public_contact_resolution
+  why_high_quality: safeguards / agent safety
+  source_url: https://www.anthropic.com/careers/jobs
+  outreach_angle: Send repo-specific one-page memo and ask for technical feedback on feature prioritization.
+  added_at_utc: '2026-05-23T00:19:17Z'
+  contact_resolution_status: resolved
+  contact_type: team_page
+  contact_email: null
+  contact_url: https://www.anthropic.com/careers/jobs
+  contact_confidence: medium
+  contact_notes: Team-level target. Resolve named researchers or application/referral route before direct outreach.
+  contact_resolved_at_utc: '2026-05-24T04:04:41Z'
+- name: METR autonomy evaluations team
+  organization: METR
+  tier: tier_1_eval_institute
+  quality_score_0_5: 5
+  status: needs_public_contact_resolution
+  why_high_quality: autonomous-capability evaluation
+  source_url: https://metr.org/measuring-autonomous-ai-capabilities/
+  outreach_angle: Send repo-specific one-page memo and ask for technical feedback on feature prioritization.
+  added_at_utc: '2026-05-23T00:19:17Z'
+  contact_resolution_status: resolved
+  contact_type: org_page
+  contact_email: null
+  contact_url: https://metr.org/
+  contact_confidence: medium_high
+  contact_notes: Use public team/contact route or application route if available.
+  contact_resolved_at_utc: '2026-05-24T04:04:41Z'
+- name: METR RE-Bench team
+  organization: METR
+  tier: tier_1_eval_institute
+  quality_score_0_5: 5
+  status: needs_public_contact_resolution
+  why_high_quality: R&D capability evals / time horizons
+  source_url: https://metr.org/blog/2024-11-22-evaluating-r-d-capabilities-of-llms/
+  outreach_angle: Send repo-specific one-page memo and ask for technical feedback on feature prioritization.
+  added_at_utc: '2026-05-23T00:19:17Z'
+  contact_resolution_status: resolved
+  contact_type: org_page
+  contact_email: null
+  contact_url: https://metr.org/blog/2024-11-22-evaluating-r-d-capabilities-of-llms/
+  contact_confidence: medium_high
+  contact_notes: Resolve authors/contact from METR page.
+  contact_resolved_at_utc: '2026-05-24T04:04:41Z'
+- name: AI control / monitorability researchers
+  status: needs_public_contact
+  why: High-priority target for this research bet.
+  added_at_utc: '2026-05-23T00:17:51Z'
+  contact_resolution_status: needs_research
+  contact_type: needs_research
+  contact_email: null
+  contact_url: null
+  contact_confidence: low
+  contact_notes: Needs public contact route resolution from official page/paper/profile.
+  contact_resolved_at_utc: '2026-05-24T08:53:58Z'
+- name: Anthropic AI Observability researchers
+  status: needs_public_contact
+  why: High-priority target for this research bet.
+  added_at_utc: '2026-05-23T00:17:51Z'
+  contact_resolution_status: resolved
+  contact_type: team_page
+  contact_email: null
+  contact_url: https://www.anthropic.com/careers/jobs
+  contact_confidence: medium
+  contact_notes: Team-level target. Resolve named researchers or application/referral route before direct outreach.
+  contact_resolved_at_utc: '2026-05-24T04:04:41Z'
+- name: Anthropic Safeguards researchers
+  status: needs_public_contact
+  why: High-priority target for this research bet.
+  added_at_utc: '2026-05-23T00:17:51Z'
+  contact_resolution_status: resolved
+  contact_type: team_page
+  contact_email: null
+  contact_url: https://www.anthropic.com/careers/jobs
+  contact_confidence: medium
+  contact_notes: Team-level target. Resolve named researchers or application/referral route before direct outreach.
+  contact_resolved_at_utc: '2026-05-24T04:04:41Z'
+- name: METR autonomy evaluation researchers
+  status: needs_public_contact
+  why: High-priority target for this research bet.
+  added_at_utc: '2026-05-23T00:17:51Z'
+  contact_resolution_status: needs_research
+  contact_type: needs_research
+  contact_email: null
+  contact_url: null
+  contact_confidence: low
+  contact_notes: Needs public contact route resolution from official page/paper/profile.
+  contact_resolved_at_utc: '2026-05-24T08:53:58Z'
+updated_at_utc: '2026-05-24T08:53:58Z'

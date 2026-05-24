@@ -1,0 +1,6 @@
+version: 1
+repo: agent-observability-evals
+limitations:
+- No claim of state of the art.
+- No claim of complete implementation of latest papers.
+- Public-data/clean-room only.
